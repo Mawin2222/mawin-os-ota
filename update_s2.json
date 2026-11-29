@@ -1,5 +1,5 @@
 {
-  "version": "4.5.1",
-  "notes": "v4.5.1 S2 Mini: Zero-Extra-RAM GitHub OTA + BME680 Dedicated Wire1 (SDA 37 / SCL 39)",
-  "url": "https://raw.githubusercontent.com/Mawin2222/mawin-os-ota/main/mawin_os_s2_v4.5.1.bin"
+  "version": "4.6",
+  "notes": "v4.6 S2 Mini: 24/7 Stability (20s Watchdog + BME680 Auto-Recovery + Anti-Frag RAM) & Clean Web UI",
+  "url": "https://raw.githubusercontent.com/Mawin2222/mawin-os-ota/main/mawin_os_s2_v4.6.bin"
 }

@@ -1,5 +1,5 @@
 {
-  "version": "4.6.4",
-  "notes": "v4.6.4: Fix Buzzer millis() Underflow Bug (All Sounds + 2650Hz Power Siren Working 100%)",
-  "url": "https://raw.githubusercontent.com/Mawin2222/mawin-os-ota/main/mawin_os_s2_v4.6.4.bin"
+  "version": "4.6.5",
+  "notes": "v4.6.5: Unlock Low Gas Threshold (Warn 30 / Danger 50) + Test Gas Button triggers Home Assistant Mobile Alert via MQTT",
+  "url": "https://raw.githubusercontent.com/Mawin2222/mawin-os-ota/main/mawin_os_s2_v4.6.5.bin"
 }
